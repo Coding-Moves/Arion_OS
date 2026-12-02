@@ -1,15 +1,20 @@
 # Arion OS
 
-> A personal computing operating system — fast, simple, powerful.
+> An experimental, Haiku-derived operating-system learning project.
 > **Powered by Coding Moves** ✦
 
 ---
 
 ## What is Arion OS?
 
-Arion OS is a personal computing operating system. It is fast, simple to use, easy to learn, and yet very powerful.
+Arion OS is an experimental operating-system development and learning project
+maintained by the **Coding Moves** team. It is intended for systems programmers
+and OS-development learners studying a Haiku-derived architecture—not as a
+production-ready, general-purpose desktop OS.
 
-Built as an experimental OS project by the **Coding Moves** team.
+The repository includes upstream-derived components and local branding/work.
+See [provenance and current limits](docs/PROVENANCE_AND_LIMITS.md) before
+building, redistributing, or relying on an image.
 
 ---
 
@@ -88,7 +93,9 @@ Arion OS
 
 ## Running Arion OS
 
-Run in VirtualBox using the generated `.vmdk`:
+The following VirtualBox notes are historical project guidance, not a
+currently verified release/install path. Only use an image you built yourself
+or whose provenance you can verify:
 
 1. VM type: `Other/Unknown (64-bit)`
 2. RAM: `1024 MB`
@@ -99,6 +106,11 @@ Run in VirtualBox using the generated `.vmdk`:
 ---
 
 ## Building from Source
+
+The build instructions are retained as a starting point for experienced Linux
+or WSL2 users. They have not been revalidated in a clean environment for this
+documentation update; record your host, tool versions, and result before
+reporting a build problem.
 
 **Requirements (WSL2/Linux):**
 ```bash
